@@ -1,73 +1,80 @@
-<!-- Banner -->
-![Miftah Rizky profile banner](./banner.png)
-
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./role-static.svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Data+Engineer;IoT+Enthusiast" alt="Full-Stack Developer, Data Engineer, and IoT Enthusiast">
-  </picture>
+  <img src="./profile-hero.svg" width="100%" alt="Miftah Rizky — AI, software, and data" />
 </p>
 
 <p align="center">
-  I'm <strong>Miftah Rizky A</strong>, based in Indonesia. I build with modern technologies, enjoy open source, and share what I learn.
-</p>
-
-<p align="center">
-  <a href="https://miftah-rizky.vercel.app/">Portfolio</a> ·
+  <a href="https://miftah-rizky.vercel.app/"><strong>Portfolio</strong></a> ·
   <a href="https://www.linkedin.com/in/mifthrizky/">LinkedIn</a> ·
   <a href="mailto:miftahrizky249@gmail.com">Email</a> ·
   <a href="https://www.instagram.com/mifthrizky/">Instagram</a>
 </p>
 
----
+## A little about what I do
 
-## About me
+<table>
+  <tr>
+    <td width="38%" align="center" valign="middle">
+      <img src="./workspace-card.svg" width="280" alt="Illustration of a developer workspace at dusk" />
+    </td>
+    <td valign="middle">
+      I’m <strong>Miftah Rizky A</strong>, a developer in Indonesia focused on AI, software, and data. I like turning ideas into useful tools and learning by building.
+      <br /><br />
+      ✳ &nbsp; Exploring practical AI experiences<br />
+      ◈ &nbsp; Building thoughtful web software<br />
+      ⌁ &nbsp; Working with data and databases
+    </td>
+  </tr>
+</table>
 
-I'm a passionate full-stack developer who enjoys crafting elegant solutions, writing clean code, and continuously learning.
+## Toolkit
 
-- 🔧 Building with **JavaScript**, **React**, and **Node.js**
-- 🌱 Exploring **Python**, **Web3**, and **cloud technologies**
-- 📚 Sharing knowledge through blogs and contributions
-- 🤝 Open to collaborations and exciting projects
-- ☕ Best code is written after the third coffee
-
-## Tech stack
-
-**Languages**<br>
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+**AI & machine learning**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-512BD4?style=flat-square&logo=onnx&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-2563EB?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-4B6BFB?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 
-**Frontend**<br>
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & data**<br>
+**Web & application development**<br>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-20232A?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-303030?style=flat-square&logo=express&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+**Data engineering & analytics**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=111827)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white)
+![Talend](https://img.shields.io/badge/Talend-FF6D70?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827)
 
-**Tools**<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Tools & infrastructure**<br>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
 
-## GitHub activity
+## GitHub contributions
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=mifthrizky&theme=radical&hide_border=true" alt="Miftah's GitHub contribution streak">
-  </a>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Three-dimensional view of my GitHub contributions" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mifthrizky/mifthrizky/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mifthrizky/mifthrizky/output/github-snake.svg">
-  <img alt="Animated graph of Miftah's GitHub contributions" src="https://raw.githubusercontent.com/mifthrizky/mifthrizky/output/github-snake.svg">
-</picture>
+*Contribution graph refreshes daily.*
