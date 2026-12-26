@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="42" viewBox="0 0 650 42">
+  <style>
+    text { fill: #334155; font: 500 20px 'Fira Code', monospace; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e2e8f0; }
+    }
+  </style>
+  <text x="325" y="28" text-anchor="middle">Full-Stack Developer | Data Engineer | IoT Enthusiast</text>
+</svg>
